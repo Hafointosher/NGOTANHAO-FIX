@@ -1,0 +1,13 @@
+# NGOTANHAO-FIX Cloudflare Worker gateway only. — ngotanhao / Ngô Tấn Hào
+# The stable PowerShell/Office activation source files are not modified.
+# Cloudflare Workers Builds runs from the repository root.
+name = "ngotanhao-fix"
+main = "deployment/cloudflare/worker.js"
+compatibility_date = "2026-12-04"
+workers_dev = true
+
+# Bundle PowerShell text into the deployed Worker (no GitHub fetch at runtime).
+[[rules]]
+type = "Text"
+globs = ["**/*.ps1"]
+fallthrough = true
